@@ -1,0 +1,15 @@
+{
+  "name": "mdstudio-telegram-bot",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ربات تلگرام: Markdown را با برنامهٔ MD Studio (نسخهٔ ۲۴) به PDF و PNG تبدیل می‌کند",
+  "main": "bot.js",
+  "scripts": { "start": "node bot.js", "test": "node test/run-test.js" },
+  "engines": { "node": ">=18" },
+  "dependencies": {
+    "html2canvas": "1.4.1",
+    "marked": "12.0.2",
+    "playwright": "^1.49.0",
+    "vazirmatn": "33.0.3"
+  }
+}
