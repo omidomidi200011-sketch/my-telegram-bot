@@ -1,0 +1,74 @@
+{
+  "app": "mdstudio-settings",
+  "version": 1,
+  "exportedAt": "2026-12-10T11:21:52.419Z",
+  "settings": {
+    "theme": "midnight",
+    "layout": "classic",
+    "custom": {},
+    "digits": "fa",
+    "strong": false,
+    "headLines": false,
+    "fs": 16,
+    "lh": 1.8,
+    "width": 900,
+    "titleBlock": true,
+    "trimTail": false,
+    "bidiFix": true,
+    "moveArrows": true,
+    "paged": false,
+    "pageNum": true,
+    "pageNumStyle": "lines",
+    "pageNumFirst": true,
+    "pageMargin": 16,
+    "tableMode": "smart",
+    "repeatHead": true,
+    "pageZoom": 100,
+    "embedMeta": true,
+    "flipArrows": true
+  },
+  "signature": {
+    "enabled": false,
+    "style": "banner",
+    "pos": "top",
+    "align": "center",
+    "scale": 100,
+    "gap": 40,
+    "bg": "",
+    "color": "",
+    "linkColor": "",
+    "underline": false,
+    "wm": {
+      "on": false,
+      "text": "Amir Alizadeh",
+      "size": 40,
+      "opacity": 6
+    },
+    "lines": [
+      {
+        "kind": "link",
+        "label": "کانال تلگرام آرشیو جزوات پزشکی:",
+        "text": "@ZBMU_Jozveh",
+        "url": "https://t.me/ZBMU_Jozveh",
+        "size": 28,
+        "color": "",
+        "lcolor": "",
+        "bold": true,
+        "italic": false,
+        "after": 20
+      },
+      {
+        "kind": "text",
+        "label": "",
+        "text": "Summarized by Amir Alizadeh",
+        "url": "",
+        "size": 18,
+        "color": "",
+        "lcolor": "",
+        "bold": false,
+        "italic": false,
+        "after": 12
+      }
+    ]
+  }
+}
