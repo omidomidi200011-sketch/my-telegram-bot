@@ -1,0 +1,37 @@
+name: telegram-bot
+
+on:
+  schedule:
+    - cron: '*/20 * * * *'     # هر ۲۰ دقیقه؛ اگر اجرای قبلی هنوز در جریان باشد، نوبت می‌گیرد و بلافاصله بعد از آن شروع می‌شود
+  workflow_dispatch:           # اجرای دستی از تب Actions
+
+# هیچ‌وقت دو نمونه از ربات هم‌زمان اجرا نشود (تلگرام اجازه نمی‌دهد)
+concurrency:
+  group: telegram-bot
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: npm
+
+      - name: Install
+        run: npm ci --no-audit --no-fund
+
+      - name: Run bot (≈5.5 hours, then exits cleanly)
+        env:
+          BOT_TOKEN: ${{ secrets.BOT_TOKEN }}
+          ALLOWED_USERS: ${{ vars.ALLOWED_USERS }}
+          CHROME_PATH: /usr/bin/google-chrome
+          RUN_SECONDS: '19500'
+        run: node bot.js
